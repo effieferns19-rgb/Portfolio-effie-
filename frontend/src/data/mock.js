@@ -37,9 +37,9 @@ export const WORK = [
 
 export const TIMELINE = [
   {
-    badge: 'Feb 2025 – Present',
+    badge: 'Feb 2025 – Oct 2026',
     title: 'UI/UX Designer - Kilowott, Goa',
-    desc: 'Currently designing products and experiences, continually building on this foundation',
+    desc: 'Designed digital interfaces with purpose, letting each project sharpen the next',
     photos: ['/images/kw_team_new.png'],
     caption: 'Design team, KW',
     readymade: true,
@@ -66,7 +66,7 @@ export const TIMELINE = [
     caption: '',
   },
   {
-    badge: '2015 – 2017',
+    badge: '2017 – 2021',
     title: 'BFA Applied Arts, Goa College of Art.',
     desc: 'Built a foundation in graphic design, visual systems, typography and design storytelling.',
     photos: ['/images/tl_bfa.jpg'],
